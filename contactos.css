@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:  #fdabd3;
+    color: rgb(15, 0, 0);
+    font-family: Arial, sans-serif;
+}
+
+/* MENÚ */
+.menu {
+    position: relative;
+    padding: 15px 0;
+}
+
+.flecha {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(7, 0, 0);
+    font-size: 22px;
+    text-decoration: none;
+}
+
+/* MENÚ CENTRADO Y LETRA NORMAL */
+.menu nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.menu nav a {
+    color: rgb(19, 0, 0);
+    text-decoration: none;
+    font-size: 18px; /* normal como la foto */
+    font-family: Arial, sans-serif; /* SIN cursiva */
+}
+
+/* CONTENIDO */
+.contenedor {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* TÍTULOS CURSIVOS (COMO LA FOTO) */
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    margin-bottom: 45px;
+}
+
+h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+/* CONTACTOS */
+.contactos {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+}
+
+.item {
+    width: 30%;
+}
+
+.item i {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.item p {
+    font-size: 18px;
+}
+
+/* UBICACIÓN */
+.ubicacion i {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.ubicacion p {
+    font-size: 20px;
+}
